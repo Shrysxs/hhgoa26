@@ -490,11 +490,11 @@ motif.
 Example:
 
 ``` text
-        ☼
+        *
      ╱─────╲
     ~ HH26 ~
      ╲─────╱
-        🌴
+      (palm)
 ```
 
 Do not rely on emoji for the actual generated artifact. Use SVG paths /
